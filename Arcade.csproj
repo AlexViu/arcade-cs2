@@ -6,6 +6,7 @@
     <AssemblyName>Arcade</AssemblyName>
     <RootNamespace>Arcade</RootNamespace>
     <Version>1.0.0</Version>
+    <Authors>Lonza</Authors>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
   </PropertyGroup>
   <ItemGroup>

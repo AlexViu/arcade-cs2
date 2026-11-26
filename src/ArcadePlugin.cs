@@ -24,7 +24,7 @@ public partial class ArcadePlugin : BasePlugin, IPluginConfig<ArcadeConfig>
 {
     public override string ModuleName => "Arcade";
     public override string ModuleVersion => "1.0.0";
-    public override string ModuleAuthor => "Random Picks";
+    public override string ModuleAuthor => "Lonza";
     public override string ModuleDescription => "Retro minigames while you wait to respawn";
 
     private const PlayerButtons Watched = PlayerButtons.Forward | PlayerButtons.Back | PlayerButtons.Moveleft |
