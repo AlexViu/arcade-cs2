@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Arcade</AssemblyName>
+    <RootNamespace>Arcade</RootNamespace>
+    <Version>1.0.0</Version>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.375" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- RandomPicksHud menu API (shared/RandomPicksHudApi on the server). Not copied: the server loads it. -->
+    <Reference Include="RandomPicksHudApi">
+      <HintPath>lib\RandomPicksHudApi.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="lang\*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
